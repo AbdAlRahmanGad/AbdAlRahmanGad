@@ -10,7 +10,7 @@
 
 ## Currently
 
-- Contributing to [WebKit](https://github.com/WebKit/WebKit).
+- Contributing to Swift lang projects.
 - Looking for new software engineering opportunities 👀.
 
 > [Full list of open source contributions](https://gist.github.com/AbdAlRahmanGad/23df2d40326ef665422d261faef211b6)
